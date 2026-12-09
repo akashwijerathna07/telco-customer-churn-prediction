@@ -1,0 +1,7 @@
+Model,Setting,Accuracy,Precision,Recall,F1,ROC_AUC,PR_AUC
+KNN,Baseline,0.7672,0.5693,0.5053,0.5354,0.774,0.5211
+Logistic Regression,Baseline,0.8006,0.6576,0.5187,0.58,0.843,0.6394
+Random Forest,Baseline,0.7885,0.6267,0.5027,0.5579,0.8241,0.6218
+KNN,Tuned,0.7246,0.489,0.8342,0.6166,0.8333,0.6309
+Logistic Regression,Tuned,0.7473,0.5158,0.7834,0.6221,0.8428,0.6398
+Random Forest,Tuned,0.7686,0.5453,0.7727,0.6394,0.8458,0.655
